@@ -8,10 +8,13 @@ Hands-on experience in alert/incident triage, investigation, mitigation and reme
 ## Cybersecurity skills
 ▪ Hands-on experience in alert and incident triage, investigation, threat detection, risk analysis, attack vector identification,
 anomaly detection, log analysis and correlation, mitigation, and security posture assessment.
+
 ▪ Hands-on exposure to security platforms and technologies such as SIEM, EDR, SASE, WAAP, CSPM, IAM, and EASM,
 including alert and detection investigation, implementation, integration, administration, and optimization.
+
 ▪ Knowledge of AWS and Microsoft Azure cloud services, including Compute, Storage, Networking, Databases, Identity,
 Security, Application Services, and Cloud Security.
+
 ▪ Experience in conducting hypothesis-driven, intelligence-driven, anomaly-based, and data-driven threat hunts across
 security tools and platforms.
 ▪ Hands-on experience with EDR platforms such as CrowdStrike Falcon and Microsoft Defender to perform detection and
