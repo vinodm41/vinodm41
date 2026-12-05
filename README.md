@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Vinod More
+# 👋 Hello, I'm Vinod More a passionate Cybersecurity professional.
 <a href="https://www.linkedin.com/in/vinodm41/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 ## Summary:
@@ -41,15 +41,27 @@ Architecture.
 
 ## Cybersecurity Certifications & Trainings
 ▪ Certified Cyber Threat Intelligence Analyst (CTIA), EC-Council
+
 ▪ Certified Ethical Hacker version 9 (CEH), EC-Council
+
 ▪ AWS Certified Cloud Practitioner (CLF-C02)
+
 ▪ AWS Certified Solutions Architect – Associate (SAA-C03)
+
 ▪ AWS Certified Security – Specialty (SCS-C03)
+
 ▪ Microsoft Security, Compliance, and Identity Fundamentals (SC-900)
+
 ▪ Microsoft Security Operations Analyst (SC-200)
+
 ▪ Microsoft Identity and Access Administrator (SC-300)
+
 ▪ Microsoft Azure Fundamentals (AZ-900)
+
 ▪ Microsoft Azure Administrator Associate (AZ-104)
+
 ▪ Cloud and AI Security Engineer Associate (SC-500)
+
 ▪ CompTIA Certified Penetration Tester (PenTest+)
+
 ▪ CompTIA Cybersecurity Analyst (CySA+)
