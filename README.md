@@ -17,22 +17,27 @@ Security, Application Services, and Cloud Security.
 
 ▪ Experience in conducting hypothesis-driven, intelligence-driven, anomaly-based, and data-driven threat hunts across
 security tools and platforms.
+
 ▪ Hands-on experience with EDR platforms such as CrowdStrike Falcon and Microsoft Defender to perform detection and
 alert triage, investigation, evidence collection, containment, remediation, and remote host investigation.
+
 ▪ Hands-on exposure to SIEM platforms such as Splunk and Wazuh, covering log analysis, correlation rule development,
 security use case deployment, use case tuning and optimization, and platform integrations.
+
 ▪ Good understanding of the cybersecurity threat landscape, emerging vulnerabilities, and mitigation techniques, aligned
 with industry frameworks, standards, and best practices.
+
 ▪ Foundational understanding of cloud security principles and technologies, including securing infrastructure and
 workloads across AWS and Microsoft Azure, identity and access management (IAM), logging and monitoring, and cloud-
 native security controls.
+
 ▪ Foundational understanding of cloud-native technologies, microservices, containerization, container orchestration,
 container security, serverless computing, observability and monitoring, Infrastructure as Code (IaC), DevOps, DevSecOps,
 Docker, and Kubernetes.
+
 ▪ Leveraging Artificial Intelligence (AI) tools to enhance security alert analysis and investigation, threat hunting, and
 detection engineering, while strengthening technical knowledge and skills in Security Engineering and Security
 Architecture.
-
 
 ## Cybersecurity Certifications & Trainings
 ▪ Certified Cyber Threat Intelligence Analyst (CTIA), EC-Council
